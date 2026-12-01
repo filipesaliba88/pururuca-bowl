@@ -1,6 +1,14 @@
 [
   {
     "temporada": 2026,
+    "semana": 12,
+    "arquivo": "2026-rodada-12.json",
+    "manchete": "Toucinho faz 192, Bacon Smashers faz 61 e a liga finge que é o mesmo esporte",
+    "comentarista": "Sherlock Holmes",
+    "rotulo": "Rodada 12"
+  },
+  {
+    "temporada": 2026,
     "semana": 11,
     "arquivo": "2026-rodada-11.json",
     "manchete": "Líder vence com 71 pontos no banco e ainda acha que é mérito",
