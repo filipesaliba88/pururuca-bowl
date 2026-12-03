@@ -1,34 +1,34 @@
 {
   "temporada": 2026,
-  "semana": 11,
-  "gerado_em": "2026-11-19T13:18:23.067Z",
-  "manchete": "Líder x vice e meio boletim médico: a semana 11 chega mancando",
-  "coluna": "Seu Pururuca aqui, de novo encostado no balcão, olhando essa tabela que parece pelotão de retardatários. Do 6º ao 10º lugar tem CINCO times com 4–6: Philadelphia Roast Pork, Green Ribs n' Roll, Baconators 🥓, Denver Bacons e Contagens Torresmo. Cinco. É tanta mediocridade empatada que o desempate vai ter que ser no par ou ímpar. E lá em cima, Bisteca Lombos Patriots (7–3, 1378.73 pontos, o melhor ataque da liga) se encara com Green Baycon (6–4), os dois vindo de DVVV igualzinho, como se tivessem combinado. Esse é o jogo da rodada e o retrospecto é 1 a 1 — ou seja, ninguém resolveu nada até hoje.\n\nAgora o boletim médico, que esta semana parece lista de espera de pronto-socorro. Green Ribs n' Roll tem Lamar Jackson (QB) no IR e Michael Pittman Jr. (WR) no IR, e ainda assim aparece como se fosse competir normalmente. Toucinho 🐗 chega com Josh Jacobs (RB) Out e Puka Nacua (WR) no IR, e DeVonta Smith (WR) Questionable pra tirar o sono. Baconators 🥓 vem de DDDD — quatro derrotas seguidas, meus amigos — e ainda com Marvin Harrison Jr. (WR) Out e Jake Ferguson (TE) Out. Philadelphia Roast Pork tem Drake Maye (QB) Out e vai precisar de criatividade. Bisteca não escapa: A.J. Brown (WR) Out, TreVeyon Henderson (RB) no IR e os dois tight ends, Dalton Kincaid e Brock Bowers, Questionable. Dá pra passar a rodada inteira só lendo essas linhas e esquecer de escalar.\n\nE é aí que mora o drama anual desta liga. Todo mundo sabe quem está Questionable, todo mundo jura que vai acompanhar as notícias da manhã, e todo mundo deixa o cara no banco... do lado errado. Contagens Torresmo está em último com 1246.51 pontos feitos, mas vem de VDVV e pega Denver Bacons, que tomou 1388.1 pontos contra — o maior sofrimento da liga. Jogo de dois afogados brigando pela mesma boia. Palpite é palpite, posso estar escrevendo bobagem e na terça eu volto pra levar vaia. Só não venham reclamar depois: a escalação trava quando o jogo começa, e o apito não espera ninguém acordar.",
+  "semana": 13,
+  "gerado_em": "2026-12-03T15:10:11.435Z",
+  "manchete": "Bisteca embala 4 seguidas e o boletim médico virou lista de titulares",
+  "coluna": "Treze rodadas e o Seu Pururuca já entendeu o roteiro: o Bisteca Lombos Patriots está 9–3, com quatro vitórias seguidas e 1651.69 pontos, e mesmo assim tem Brock Bowers fora, A.J. Brown na IR e TreVeyon Henderson na IR. Ou seja, o líder ganha mancando. Imagina quando o elenco estiver inteiro — aí é melhor a liga pedir música. Do outro lado da tabela, o Green Ribs n' Roll amarga 4–8 com Lamar Jackson na IR, e segue teimando como quem acha que a semana que vem é sempre melhor. Não é, meu filho. A semana que vem é a 14.\n\nO jogo mais triste da rodada é Green Ribs n' Roll × Denver Bacons, que juntos parecem um pronto-socorro: o Denver tem OITO nomes no boletim, incluindo Davante Adams na IR e Tyler Shough fora, e com 1704.25 pontos sofridos é o time mais esfaqueado da liga. Enquanto isso, Philadelphia Roast Pork pega o Toucinho 🐗 sem Drake Maye (Out) e sem Colston Loveland (Out) — boa sorte montando esse ataque com fé e chiclete. Já o Bacon Smashers, com Brock Purdy questionável e três running backs na IR, vai visitar o Custelinha, que vem de DDVD e tem Saquon Barkley como questionable. É duelo de quem tem menos dor de cabeça, não de quem joga melhor.\n\nE tem o Contagens Torresmo, 5–7 mas vindo de VVDV, achando que é hora de encarar o líder com Joe Burrow questionável. Admirável. O Baconators 🥓 finalmente ganhou uma depois de três derrotas e agora encara o Green Baycon, que já perdeu pra ele uma vez e deve estar com isso atravessado. Palpite é palpite, cada um pode rir de mim na terça. Agora o recado chato de sempre: escalação trava quando o jogo começa. Hoje à noite já tem bola rolando — quem deixar questionable no banco sem olhar, ou pior, no time titular sem olhar, não venha chorar no grupo depois. O Seu Pururuca avisou.",
   "palpites": [
     {
-      "confronto": "Green Ribs n' Roll × Toucinho 🐗",
+      "confronto": "Green Ribs n' Roll × Denver Bacons",
+      "favorito": "Denver Bacons",
+      "porque": "Oito no boletim médico e ainda assim é o lado menos quebrado da parada."
+    },
+    {
+      "confronto": "Baconators 🥓 × Green Baycon",
+      "favorito": "Green Baycon",
+      "porque": "7–5 e 1597.42 pontos pesam mais que uma vitória solitária no retrospecto."
+    },
+    {
+      "confronto": "Philadelphia Roast Pork × Toucinho 🐗",
       "favorito": "Toucinho 🐗",
-      "porque": "Mesmo com Josh Jacobs Out, 1341.23 pontos pesam mais que um time que perdeu o QB pro IR."
+      "porque": "Difícil ganhar sem quarterback; o Roast Pork tem Drake Maye fora e fé sobrando."
     },
     {
-      "confronto": "Baconators 🥓 × Custelinha",
+      "confronto": "Custelinha × Bacon Smashers",
       "favorito": "Custelinha",
-      "porque": "Quem vem de DDDD só tem um lugar pra ir, e não é pra cima."
+      "porque": "Vem de DDVD e mesmo assim tem 95 pontos a mais no acumulado — diz tudo."
     },
     {
-      "confronto": "Contagens Torresmo × Denver Bacons",
-      "favorito": "Contagens Torresmo",
-      "porque": "Último colocado com VDVV contra um time que já levou 1388.1 pontos na cara."
-    },
-    {
-      "confronto": "Bisteca Lombos Patriots × Green Baycon",
+      "confronto": "Bisteca Lombos Patriots × Contagens Torresmo",
       "favorito": "Bisteca Lombos Patriots",
-      "porque": "Líder com o melhor ataque da liga, mesmo escalando dois TEs Questionable no olho."
-    },
-    {
-      "confronto": "Philadelphia Roast Pork × Bacon Smashers",
-      "favorito": "Bacon Smashers",
-      "porque": "Difícil ganhar jogo com Drake Maye Out e o RB room inteiro no boletim."
+      "porque": "Quatro vitórias seguidas e meia escalação no estaleiro; é quase ofensivo."
     }
   ],
   "boletim": [
@@ -37,71 +37,40 @@
       "jogadores": [
         "Jack Campbell (LB) — IR",
         "Darren Waller (TE) — Questionable",
-        "Lamar Jackson (QB) — IR",
-        "Michael Pittman Jr. (WR) — IR"
-      ]
-    },
-    {
-      "time": "Toucinho 🐗",
-      "jogadores": [
-        "Caleb Douglas (WR) — Questionable",
-        "Josh Jacobs (RB) — Out",
-        "Blake Cashman (LB) — Questionable",
-        "DeVonta Smith (WR) — Questionable",
-        "Puka Nacua (WR) — IR"
-      ]
-    },
-    {
-      "time": "Baconators 🥓",
-      "jogadores": [
-        "Marvin Harrison Jr. (WR) — Out",
-        "Tyler Loop (K) — IR",
-        "Carnell Tate (WR) — Questionable",
-        "Jaylen Waddle (WR) — Questionable",
-        "Nick Bolton (LB) — Questionable",
-        "Jake Ferguson (TE) — Out"
-      ]
-    },
-    {
-      "time": "Custelinha",
-      "jogadores": [
-        "Edgerrin Cooper (LB) — IR",
-        "Amani Hooker (DB) — Questionable"
-      ]
-    },
-    {
-      "time": "Contagens Torresmo",
-      "jogadores": [
-        "Jeremiyah Love (RB) — IR",
-        "T.J. Hockenson (TE) — Questionable",
-        "Matt Gay (K) — Questionable"
+        "Lamar Jackson (QB) — IR"
       ]
     },
     {
       "time": "Denver Bacons",
       "jogadores": [
-        "Jordyn Tyson (WR) — Questionable",
+        "Malik Nabers (WR) — Questionable",
+        "Ollie Gordon II (RB) — Questionable",
+        "Tyler Shough (QB) — Out",
+        "Denzel Boston (WR) — Questionable",
+        "David Bailey (LB) — Questionable",
         "De'Zhaun Stribling (WR) — IR",
+        "Jacob Rodriguez (LB) — Questionable",
         "Davante Adams (WR) — IR"
       ]
     },
     {
-      "time": "Bisteca Lombos Patriots",
+      "time": "Baconators 🥓",
       "jogadores": [
-        "Dalton Kincaid (TE) — Questionable",
-        "Brock Bowers (TE) — Questionable",
-        "TreVeyon Henderson (RB) — IR",
-        "Mike Evans (WR) — Questionable",
-        "A.J. Brown (WR) — Out"
+        "Malik Washington (WR) — IR",
+        "Marvin Harrison Jr. (WR) — Questionable",
+        "Tyler Loop (K) — IR",
+        "Carnell Tate (WR) — Questionable",
+        "Jake Ferguson (TE) — Questionable"
       ]
     },
     {
       "time": "Green Baycon",
       "jogadores": [
         "Terry McLaurin (WR) — IR",
-        "Micah Parsons (LB) — PUP",
-        "Drake London (WR) — Questionable",
-        "Alec Pierce (WR) — IR"
+        "Micah Parsons (LB) — Questionable",
+        "Alec Pierce (WR) — IR",
+        "Christian Watson (WR) — Questionable",
+        "Brenton Strange (TE) — Questionable"
       ]
     },
     {
@@ -110,17 +79,59 @@
         "Drake Maye (QB) — Out",
         "Tyrone Tracy Jr. (RB) — IR",
         "Bhayshul Tuten (RB) — Questionable",
-        "Kenneth Walker III (RB) — Questionable"
+        "Colston Loveland (TE) — Out",
+        "David Montgomery (RB) — Questionable",
+        "Quinnen Williams (DT) — Questionable"
+      ]
+    },
+    {
+      "time": "Toucinho 🐗",
+      "jogadores": [
+        "Harold Fannin Jr. (TE) — Questionable",
+        "Josh Jacobs (RB) — Questionable",
+        "Blake Cashman (LB) — Questionable",
+        "DeVonta Smith (WR) — Questionable",
+        "Puka Nacua (WR) — IR"
+      ]
+    },
+    {
+      "time": "Custelinha",
+      "jogadores": [
+        "Edgerrin Cooper (LB) — IR",
+        "Matthew Golden (WR) — Questionable",
+        "Saquon Barkley (RB) — Questionable"
       ]
     },
     {
       "time": "Bacon Smashers",
       "jogadores": [
-        "Ladd McConkey (WR) — Questionable",
+        "Cam Skattebo (RB) — Questionable",
         "RJ Harvey (RB) — IR",
         "Tremaine Edmunds (LB) — IR",
-        "Andrew Van Ginkel (LB) — Questionable",
-        "Jordan Addison (WR) — Out"
+        "Kenny Gainwell (RB) — IR",
+        "Brock Purdy (QB) — Questionable",
+        "Parker Washington (WR) — Questionable",
+        "Jordan Addison (WR) — Questionable"
+      ]
+    },
+    {
+      "time": "Bisteca Lombos Patriots",
+      "jogadores": [
+        "Brock Bowers (TE) — Out",
+        "TreVeyon Henderson (RB) — IR",
+        "Mike Evans (WR) — Questionable",
+        "A.J. Brown (WR) — IR",
+        "Deebo Samuel Sr. (WR) — Questionable",
+        "Tee Higgins (WR) — Questionable"
+      ]
+    },
+    {
+      "time": "Contagens Torresmo",
+      "jogadores": [
+        "Will Anderson Jr. (DL) — Questionable",
+        "Jeremiyah Love (RB) — IR",
+        "KC Concepcion Jr. (WR) — Questionable",
+        "Joe Burrow (QB) — Questionable"
       ]
     }
   ]
