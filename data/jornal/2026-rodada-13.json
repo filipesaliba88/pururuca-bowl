@@ -1,0 +1,127 @@
+{
+  "temporada": 2026,
+  "semana": 13,
+  "playoffs": false,
+  "comentarista": "Mestre Yoda",
+  "gerado_em": "2026-12-08T23:39:53.884Z",
+  "manchete": "Banco lota, time esvazia: a rodada em que todos jogaram com reservas",
+  "coluna": {
+    "titulo": "Semana 13: o campeonato do banco de reservas",
+    "texto": "Trinta e três anos de boteco e eu nunca vi tanta gente escalar o time errado na mesma tarde. Somando só os cinco confrontos, foram mais de trezentos e oitenta pontos sentados no banco, de bermuda, tomando refrigerante. Se existisse uma liga paralela só com os reservas de vocês, ela teria mais audiência.\n\nO Cemitério de Craques vai pro Toucinho 🐗, com 66,36 pontos apodrecendo, incluindo Caleb Williams com 21,16 e Harold Fannin Jr. com 10,5. Ganhou mesmo assim, por 122,77 a 95,39, o que é pior: agora vai achar que o método funciona. Logo atrás vem o Bacon Smashers, com 65,12 no banco e um Brock Purdy de 29,32 que pontuou mais do que o time inteiro conseguiu de vantagem. Perdeu por 28,5. Faça as contas, ou melhor, não faça, vai doer.\n\nO Vexame é do Baconators 🥓, que levou 159,00 a 115,42 do Green Baycon. Carnell Tate fez 32,3 — mais que o herói do vencedor — e mesmo assim o placar parece amistoso de escolinha. E o Várzea, claro, é do Green Ribs n' Roll: 79,82 pontos, a menor marca da rodada, com Cam Little entregando 2 pontos como quem entrega currículo. Quatro e nove, três derrotas seguidas, e a contratação da semana foi um DB. Tá ótimo.\n\nO Bola Cheia é do Green Baycon, 159,00, maior pontuação da rodada e o único prêmio decente desta edição. Pena que deixou 37,53 no banco com Micah Parsons fazendo 11,45 de arquibancada — quem faz 159 e ainda guarda tanto troco não é gênio, é sortudo com elenco bom. E lá em cima, o Bisteca Lombos Patriots segue líder com 9–4 mesmo depois de botar 90,86 pontos, deixar Mahomes no banco e ver Tee Higgins zerar. Liderança por currículo antigo.\n\nMinha vítima da semana é o Bacon Smashers. Ja'Marr Chase fez 29,1, Purdy fez 29,32 — e um deles estava assistindo. Sexto, sétimo, oitavo lugar, três derrotas na veia e zero movimentações na semana. Nem mexeu. Pelo menos quem erra escalando tentou alguma coisa.",
+    "vitima": "Bacon Smashers"
+  },
+  "confrontos": [
+    {
+      "id": "confronto-1",
+      "titulo": "Feio foi, mas vitória também é",
+      "resumo": "Noventa e quatro pontos, o Denver Bacons fez. Vencer com isso, possível é, quando 79,82 o adversário entrega. Jayden Daniels, 0,4 pontos marcou — do QB titular, menos que do chuteiro se espera. Já Bo Nix, 22,42 fez pelo Green Ribs n' Roll, e sozinho um time não carrega. Cam Little, 2 pontos. Dois. Em pontos de chute, a fé de vocês repousa, e trai ela sempre.",
+      "momento_decisivo": "Jonah Coleman, 16,1 entregou. Modesto, sim. Mas quando o rival 79,82 produz, modesto o bastante é. A margem de 14,26 não foi conquistada — foi concedida.",
+      "vereditos": [
+        {
+          "manager": "Denver Bacons",
+          "texto": "Quatro trocas de waiver você fez, e 94,08 pontos marcou. Agitação não é progresso, jovem. Mas 6–7 melhor que 5–8 é."
+        },
+        {
+          "manager": "Green Ribs n' Roll",
+          "texto": "Travis Hunter você buscou, defensor, enquanto 79,82 pontos o ataque produzia. A quarta derrota em cinco, nada ensinou. Soltar o apego ao que não pontua, você deve."
+        }
+      ]
+    },
+    {
+      "id": "confronto-2",
+      "titulo": "Cento e cinquenta e nove, e ainda sobrou troco",
+      "resumo": "Rome Odunze, 30,9. Carnell Tate, 32,3. O herói derrotado mais brilhou que o herói vencedor — e isso lição é: luz sozinha não aquece ninguém. O Green Baycon 159,00 fez e por 43,58 venceu. D'Andre Swift, 3,5, quase ninguém percebeu, pois sobra havia. Myles Garrett, 1,2 no outro lado — e aí percebe-se tudo.",
+      "momento_decisivo": "No banco do Green Baycon, 37,53 pontos dormiam, Micah Parsons com 11,45 entre eles. Quando 159 se marca, perdoa-se o desperdício. Perdoa-se, mas esquece-se não.",
+      "vereditos": [
+        {
+          "manager": "Green Baycon",
+          "texto": "Maior pontuação da rodada, sua foi. Sam Darnold você buscou e Micah Parsons sentou — da sorte o galho você pendura, e ele range."
+        },
+        {
+          "manager": "Baconators 🥓",
+          "texto": "C.J. Stroud, 14,02 no banco. Marvin Harrison Jr., 8,3 no banco. 22,32 guardados e 5–8 na tabela: coincidência isso não é."
+        }
+      ]
+    },
+    {
+      "id": "confronto-3",
+      "titulo": "Vencer com metade do time, aprender nada",
+      "resumo": "O Toucinho 🐗 122,77 fez, e 66,36 no banco abandonou. Caleb Williams, 21,16. Jacory Croskey-Merritt, 11,7. Harold Fannin Jr., 10,5. Um exército inteiro sentado, assistindo a batalha. Do outro lado, o Philadelphia Roast Pork 95,39 somou, com Shedeur Sanders salvando 21,86 — recém-chegado, pois Deshaun Watson a porta tomou. Sam Roush, zero. Trazido na semana, zerou na semana.",
+      "momento_decisivo": "Zach Charbonnet, 26,3, a vitória sustentou. Mas 27,38 de margem contra 66,36 de banco — vencer assim, perigoso é. A terceira vitória seguida chegou, o aprendizado não.",
+      "vereditos": [
+        {
+          "manager": "Toucinho 🐗",
+          "texto": "Puka Nacua você dispensou e 66,36 pontos no banco deixou. Segundo lugar você ocupa — pelos pontos feitos, não pelo juízo."
+        },
+        {
+          "manager": "Philadelphia Roast Pork",
+          "texto": "Herbert fora, Watson fora, Roush dentro com zero. Três mexidas numa semana, uma derrota no fim. Pressa é medo disfarçado, jovem."
+        }
+      ]
+    },
+    {
+      "id": "confronto-4",
+      "titulo": "Dois bancos brigando, um titular venceu",
+      "resumo": "Custelinha 133,38, Bacon Smashers 104,88. Mas no escuro, 47 e 65,12 pontos respiravam. Tetairoa McMillan com 22,1 e Aaron Jones Sr. com 16,6 de um lado; Brock Purdy com 29,32 e RJ Harvey com 16,8 do outro. Matthew Golden, 25,3, e Ja'Marr Chase, 29,1, lutaram sozinhos enquanto seus irmãos descansavam.",
+      "momento_decisivo": "Purdy, 29,32 no banco. A margem, 28,5. Um jogador só, bastava. O Bacon Smashers tinha a resposta e a guardou no bolso. Nenhuma movimentação na semana fez — nem mexer, nem escalar.",
+      "vereditos": [
+        {
+          "manager": "Custelinha",
+          "texto": "Mike Gesicki, 2,1, enquanto McMillan 22,1 assistia. Oito e cinco você tem, e metade disso merecia ser."
+        },
+        {
+          "manager": "Bacon Smashers",
+          "texto": "Andrew Van Ginkel zerou, Purdy brilhou do banco, três derrotas seguidas acumulou. Teimosia não é paciência, jovem."
+        }
+      ]
+    },
+    {
+      "id": "confronto-5",
+      "titulo": "O líder caiu, e ninguém notou a sombra",
+      "resumo": "Justin Jefferson, 42,3 pontos, quase metade dos 105,04 do Contagens Torresmo. Sozinho o fardo carregou, pois Maxx Crosby zero entregou. E ainda assim, 59,06 no banco dormiram — Jordan Love com 24,76, KC Concepcion Jr. com 18,8. O Bisteca Lombos Patriots, líder com 9–4, apenas 90,86 produziu. Tee Higgins, zero. Mahomes, 15,2 — no banco.",
+      "momento_decisivo": "Margem de 14,18. Josh Downs, 15,4, reserva do Bisteca Lombos Patriots. Um nome só, e outra história seria. O primeiro lugar ainda é seu, mas a queda começou — e o alto é onde mais dói cair.",
+      "vereditos": [
+        {
+          "manager": "Contagens Torresmo",
+          "texto": "Com 59,06 no banco você venceu o líder. Jefferson salvou-o, não a sabedoria. Terceira vitória em quatro — aproveite, pois breve ela é."
+        },
+        {
+          "manager": "Bisteca Lombos Patriots",
+          "texto": "Mahomes sentado, Higgins zerado, 90,86 pontos. Líder você é por acúmulo, não por mérito desta tarde."
+        }
+      ]
+    }
+  ],
+  "premios": [
+    {
+      "premio": "Cemitério de Craques",
+      "time": "Toucinho 🐗",
+      "manager": "L-Emerick",
+      "detalhe": "Deixou 66,36 pontos apodrecendo no banco."
+    },
+    {
+      "premio": "O Choro é Livre",
+      "time": "Bisteca Lombos Patriots",
+      "manager": "GaloPatriots13",
+      "detalhe": "Perdeu por 14,18 para Enock87. Ninguém merece."
+    },
+    {
+      "premio": "Vexame",
+      "time": "Baconators 🥓",
+      "manager": "filipesaliba",
+      "detalhe": "Levou 159,00 a 115,42 de QueijoMinas. Placar de amistoso contra escolinha."
+    },
+    {
+      "premio": "Várzea",
+      "time": "Green Ribs n' Roll",
+      "manager": "talesbrumon",
+      "detalhe": "Menor pontuação da rodada: 79,82. Estava jogando?"
+    },
+    {
+      "premio": "Bola Cheia",
+      "time": "Green Baycon",
+      "manager": "QueijoMinas",
+      "detalhe": "Maior pontuação da rodada: 159,00. O único prêmio bom daqui."
+    }
+  ]
+}
