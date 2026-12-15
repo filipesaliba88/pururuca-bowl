@@ -1,6 +1,14 @@
 [
   {
     "temporada": 2026,
+    "semana": 14,
+    "arquivo": "2026-rodada-14.json",
+    "manchete": "Toucinho atropela, Bisteca marca 75 e o banco do Torresmo pontua mais que gente",
+    "comentarista": "O Narrador",
+    "rotulo": "Rodada 14"
+  },
+  {
+    "temporada": 2026,
     "semana": 13,
     "arquivo": "2026-rodada-13.json",
     "manchete": "Banco lota, time esvazia: a rodada em que todos jogaram com reservas",

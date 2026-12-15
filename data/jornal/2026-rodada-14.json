@@ -1,0 +1,127 @@
+{
+  "temporada": 2026,
+  "semana": 14,
+  "playoffs": false,
+  "comentarista": "O Narrador",
+  "gerado_em": "2026-12-15T10:11:54.255Z",
+  "manchete": "Toucinho atropela, Bisteca marca 75 e o banco do Torresmo pontua mais que gente",
+  "coluna": {
+    "titulo": "Semana 14: o banco jogou melhor que vocês",
+    "texto": "Catorze semanas. Catorze. E a liga ainda acha que escalação é detalhe burocrático que se resolve no domingo de manhã entre um café e um bocejo. O Contagens Torresmo ganhou, tudo bem, parabéns, mas deixou 93,53 pontos apodrecendo no banco — Jordan Love com 29,28 e Jonathan Taylor com 22,8 assistindo tudo de camisa limpa. Se o banco do Torresmo fosse um time desta liga, estaria brigando por vaga de playoff. Leve o Cemitério de Craques e vá sentar no canto.\n\nO Bisteca Lombos Patriots levou dois prêmios na mesma rodada, o que é uma façanha que só se consegue com dedicação. Vexame e Várzea: 75,20 pontos, menor pontuação da semana, e ainda por cima apanhando 154,84 do Toucinho. Com Patrick Mahomes no banco. Eu repito devagar para o pessoal do fundo: com o Mahomes no banco, 15,92 pontos, mais do que qualquer titular do time. É 9–5 e é terceiro colocado, o que prova apenas que o calendário gosta de vocês mais do que vocês merecem.\n\nO Choro é Livre vai para o Green Ribs n' Roll, derrotado por 1,12 pelo Green Baycon. Um ponto e doze. Tre Tucker fez 19,3 sentado no banco. Nate Landman fez 13,8 sentado no banco. 4–10, quatro derrotas seguidas, e a cada semana uma forma nova e criativa de perder. Isso, confesso, tem certo mérito artístico. Mérito que não paga nada.\n\nBola Cheia para o Toucinho, 154,84, líder isolado, quatro vitórias seguidas. Único prêmio bom que saiu daqui. Agora o detalhe: deixou 77,48 no banco e ainda botou o DeVonta Smith para zerar no titular. Ou seja, nem o melhor time da liga sabe o que está fazendo — só está errando com mais talento que os outros. E o Bacon Smashers? Josh Allen faz 36,14, o time faz 100,14 no total e 77,58 no banco com Quentin Johnston zerado de 26 pontos. Quarta derrota seguida. Parem de montar time nas quartas-feiras.\n\nVítima da semana é o Bisteca Lombos Patriots, por unanimidade do meu próprio voto. Quando você tem o Mahomes e escolhe o Tyler Bass com 2 pontos como protagonista emocional da sua tarde, você não perdeu um jogo — você fez uma escolha de vida.",
+    "vitima": "Bisteca Lombos Patriots"
+  },
+  "confrontos": [
+    {
+      "id": "confronto-1",
+      "titulo": "A margem de um fio de capim",
+      "resumo": "Observem. Ao cair da tarde, dois espécimes de pelagem verde dividem o mesmo território, e a natureza decide o destino por uma diferença de 1,12 ponto. O Green Baycon marca 125,38; o Green Ribs n' Roll, 124,26. O macho dominante da savana, Bryce Young, entrega 28,18 ao Baycon, enquanto D'Andre Swift permanece absolutamente imóvel, zerado, como quem finge-se de morto diante do predador. Do outro lado, Tony Pollard corre 23,8 pontos de puro instinto, mas Sam LaPorta, com 5,3, pasta distraído enquanto a manada se afasta.\n\nÉ cruel, o habitat. O Baycon abandonou 52,49 pontos à sombra — Cam Ward, 21,54, recém-capturado do território livre, e Chase Brown, 20,3 — e ainda assim sobreviveu. O Ribs deixou 46,4, com Tre Tucker marcando 19,3 de dentro do banco. Qualquer um dos dois teria revertido a tarde inteira.",
+      "momento_decisivo": "O instante em que Tre Tucker, 19,3 pontos, permanece no banco do Green Ribs n' Roll. A diferença final seria de 1,12. A natureza não oferece segunda tentativa.",
+      "vereditos": [
+        {
+          "manager": "Green Baycon",
+          "texto": "Sobreviveu por um fio e subiu para 9–5 com três vitórias seguidas. Também abandonou 52,49 pontos no mato; o predador venceu de olhos fechados."
+        },
+        {
+          "manager": "Green Ribs n' Roll",
+          "texto": "Quatro derrotas consecutivas e 4–10 na base da tabela. Perder por 1,12 com Tre Tucker sentado não é azar: é escolha registrada em ata."
+        }
+      ]
+    },
+    {
+      "id": "confronto-2",
+      "titulo": "O caçador solitário e a matilha",
+      "resumo": "No território do Denver Bacons, a estratégia é a da matilha: ninguém brilha demais, todos contribuem, e o total chega a 133,74. James Cook III lidera a caçada com 26,2. Hunter Henry, com 7, segue o grupo sem jamais participar do abate.\n\nDo lado oposto, o Philadelphia Roast Pork apostou tudo em um único exemplar extraordinário. Jaxon Smith-Njigba produziu 43,1 pontos — espetáculo raro, digno de registro em película. Mas o indivíduo excepcional não sustenta o bando sozinho. Greg Rousseau zerou. O time somou 119,7 e caiu por 14,04. Curiosamente, o Roast Pork deixou apenas 18,3 no banco, o que significa que escalou quase o melhor que tinha — e o melhor que tinha não bastava.",
+      "momento_decisivo": "Jaxon Smith-Njigba atinge 43,1 pontos e, mesmo assim, o Philadelphia Roast Pork termina abaixo. A grandeza individual não altera o resultado da espécie.",
+      "vereditos": [
+        {
+          "manager": "Denver Bacons",
+          "texto": "7–7 e três vitórias em quatro jogos, com o recém-chegado Caleb Douglas fazendo 12 no banco. Jayden Daniels com 14,66 fora da escalação sugere que a matilha ainda caça no escuro."
+        },
+        {
+          "manager": "Philadelphia Roast Pork",
+          "texto": "Terceira derrota seguida, 5–9, e com o melhor jogador da semana no elenco. Quando o banco só tem 18,3, o problema não é a escalação — é o rebanho."
+        }
+      ]
+    },
+    {
+      "id": "confronto-3",
+      "titulo": "O exemplar magnífico que ninguém viu",
+      "resumo": "Aqui, a natureza produz uma de suas ironias mais elegantes. O Bacon Smashers possui Josh Allen, criatura de 36,14 pontos, o maior predador do confronto. E ainda assim o território é perdido: 100,14 a 117,46.\n\nA explicação repousa, silenciosa, na reserva. Setenta e sete vírgula cinquenta e oito pontos dormindo fora do jogo. Quentin Johnston, 26. Brock Purdy, 19,48. RJ Harvey, 14,2. Enquanto isso, Andrew Van Ginkel zerava em campo aberto. O Baconators, por sua vez, operou com modéstia: Carnell Tate com 22,7 como maior contribuição, AJ Barner — contratado nesta mesma semana — rendendo 1,9, e um total discreto de 117,46 que foi mais que suficiente.",
+      "momento_decisivo": "Os 26 pontos de Quentin Johnston registrados no banco do Bacon Smashers. A margem foi de 17,32. Ele sozinho resolveria, e sobraria.",
+      "vereditos": [
+        {
+          "manager": "Baconators 🥓",
+          "texto": "Venceu com 117,46 e segura 2 a 0 no histórico contra o Smashers. Pegou AJ Barner no free agent para ele render 1,9 — nem toda aquisição é evolução."
+        },
+        {
+          "manager": "Bacon Smashers",
+          "texto": "Quarta derrota consecutiva com 77,58 pontos no banco. Ter o Josh Allen e perder assim é desperdício de recurso natural."
+        }
+      ]
+    },
+    {
+      "id": "confronto-4",
+      "titulo": "Ritual de dominância na planície",
+      "resumo": "Poucas vezes a câmera registra uma demonstração tão completa de hierarquia. O Toucinho avança com 154,84 pontos, maior marca da rodada, liderado por Chris Olave e seus 27,4. Quatro vitórias seguidas. Primeiro lugar da tabela. O animal alfa não corre: caminha, e o resto do habitat se afasta.\n\nDo outro lado, o Bisteca Lombos Patriots registra 75,20. A menor pontuação da semana. Dylan Sampson, capturado nos últimos dias no território livre, foi o melhor da casa com 15,1 — e mesmo ele ficou atrás de Patrick Mahomes, que produziu 15,92 confortavelmente instalado no banco, junto de Jalen Coker, 15,9, e Deebo Samuel Sr., 13,4. Cinquenta e dois vírgula setenta e dois pontos de reserva ociosa. Em campo, Tyler Bass contribuiu com 2.\n\nMargem final: 79,64. Na natureza, a isto se chama ausência de disputa.",
+      "momento_decisivo": "Patrick Mahomes termina a tarde como maior pontuador do Bisteca Lombos Patriots sem sair do banco. O resto é documentário sobre decomposição.",
+      "vereditos": [
+        {
+          "manager": "Toucinho 🐗",
+          "texto": "154,84, liderança isolada e 2 a 0 no retrospecto. Ainda assim escalou DeVonta Smith para zerar e abandonou 77,48 no banco — venceu grande apesar de si mesmo."
+        },
+        {
+          "manager": "Bisteca Lombos Patriots",
+          "texto": "Segunda derrota seguida e dois prêmios de vergonha na mesma rodada. Continua 9–5 e terceiro, o que diz mais sobre o calendário do que sobre o time."
+        }
+      ]
+    },
+    {
+      "id": "confronto-5",
+      "titulo": "Dois rebanhos, um único pasto",
+      "resumo": "O Contagens Torresmo venceu por 134,58 a 126,24, e o motivo tem nome: Chuba Hubbard, 39,2 pontos, a maior marca individual do confronto. Em contrapartida, Quinshon Judkins zerou — na natureza, o filhote promissor nem sempre acorda.\n\nMas o fenômeno mais extraordinário desta tarde não ocorreu em campo. Ocorreu à margem. Noventa e três vírgula cinquenta e três pontos do Torresmo permaneceram em repouso: Jordan Love, 29,28; Jonathan Taylor, 22,8; KC Concepcion Jr., 15,3. Um segundo rebanho inteiro, saudável e robusto, pastando em silêncio enquanto o primeiro suava pela sobrevivência.\n\nO Custelinha reagiu com Jameson Williams e seus 31,3, mas Mike Gesicki entregou apenas 5,8, e o banco tinha somente 28,1 a oferecer. A margem de 8,34 define a hierarquia da tarde.",
+      "momento_decisivo": "Chuba Hubbard crava 39,2 e cobre, sozinho, os 8,34 de diferença. Sem ele, o banco do Contagens Torresmo teria virado manchete de outro tipo.",
+      "vereditos": [
+        {
+          "manager": "Contagens Torresmo",
+          "texto": "Três vitórias seguidas e 7–7, de volta à caça por vaga. Ganhou deixando 93,53 no banco — isso não é gestão, é sorte com uniforme de competência."
+        },
+        {
+          "manager": "Custelinha",
+          "texto": "Caiu para 8–6 com apenas 28,1 de banco, ou seja, escalou o que tinha. O problema é que o que tinha incluía Mike Gesicki com 5,8."
+        }
+      ]
+    }
+  ],
+  "premios": [
+    {
+      "premio": "Cemitério de Craques",
+      "time": "Contagens Torresmo",
+      "manager": "Enock87",
+      "detalhe": "Deixou 93,53 pontos apodrecendo no banco."
+    },
+    {
+      "premio": "O Choro é Livre",
+      "time": "Green Ribs n' Roll",
+      "manager": "talesbrumon",
+      "detalhe": "Perdeu por 1,12 para QueijoMinas. Ninguém merece."
+    },
+    {
+      "premio": "Vexame",
+      "time": "Bisteca Lombos Patriots",
+      "manager": "GaloPatriots13",
+      "detalhe": "Levou 154,84 a 75,20 de L-Emerick. Placar de amistoso contra escolinha."
+    },
+    {
+      "premio": "Várzea",
+      "time": "Bisteca Lombos Patriots",
+      "manager": "GaloPatriots13",
+      "detalhe": "Menor pontuação da rodada: 75,20. Estava jogando?"
+    },
+    {
+      "premio": "Bola Cheia",
+      "time": "Toucinho 🐗",
+      "manager": "L-Emerick",
+      "detalhe": "Maior pontuação da rodada: 154,84. O único prêmio bom daqui."
+    }
+  ]
+}
