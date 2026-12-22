@@ -1,0 +1,127 @@
+{
+  "temporada": 2026,
+  "semana": 15,
+  "playoffs": true,
+  "comentarista": "Michael Scott",
+  "gerado_em": "2026-12-22T13:09:33.243Z",
+  "manchete": "Toucinho senta 70 no banco e vira churrasco do Green Baycon",
+  "coluna": {
+    "titulo": "Semana 15: o banco jogou melhor que vocês",
+    "texto": "Quinze semanas. Quinze. E eu ainda preciso abrir essa planilha toda segunda e descobrir que os dez bancos desta liga somaram mais ponto que metade dos titulares. Nesta rodada, o Baconators deixou 83,80 pontos sentados — Myles Garrett, Marvin Harrison Jr., Kyle Monangai — e ganhou assim mesmo. É o retrato perfeito do Cemitério de Craques: o prêmio não é por errar, é por errar e ainda assim escapar. Parabéns, eu acho. Agora apaga o sorriso.\n\nO Toucinho, por outro lado, fez a obra-prima da semana. Caleb Williams entregou 32,44 pontos, um presentão de Natal antecipado, e o resto do elenco titular resolveu fazer greve: 100,44 no total, a menor pontuação da rodada, com DeVonta Smith (21,2), Harold Fannin Jr. (18,9) e Josh Jacobs (17,5) assistindo de camisa limpa. São 70,58 pontos de banco. Levou 142,05 a 100,44 do Green Baycon, que ligou o Bryce Young no modo divindade (30,5) e subiu para 10–5 na liderança. Dois prêmios num confronto só: Vexame e Várzea. Colecione os dois, emoldure, pendure no boteco.\n\nO Choro é Livre foi para o Philadelphia Roast Pork, que perdeu por 5,02 para o Bacon Smashers enquanto Braelon Allen fazia 21,2 no banco. Cinco pontos. Vinte e um no banco. Faz a conta sozinho que é mais educativo. E o Bacon Smashers não vem me dar lição: ganhou com Josh Allen (33,54) e deixou 76,88 na reserva, incluindo Brock Purdy com 23,58 e Jordan Addison com 22,8. Venceu quem deixou mais dinheiro na mesa. É sempre assim por aqui.\n\nA Bola Cheia, único prêmio que não cheira a derrota, foi do Denver Bacons: 153,58 pontos, o Sean Tucker catado no free agent rendendo 21,3 e o time subindo para 8–7 na quarta posição. Antes que alguém bata palma, lembro que ele também deixou 75,86 no banco, inclusive um quarterback com 28,96. E o Bisteca Lombos Patriots, que fez oito movimentações na semana e ainda perdeu, agora soma três derrotas seguidas. Mexer muito também é um jeito de não acertar nada.\n\nVítima da semana: Toucinho. Segundo colocado, mais pontos feitos da liga inteira (2036,37) e mesmo assim entregou a menor pontuação da rodada com meio time de titular no sofá. Ter o elenco mais pontuador e escalar o lado errado dele é o tipo de talento que não se ensina. Boa sorte nos playoffs, vai precisar de um banco mais burro.",
+    "vitima": "Toucinho 🐗"
+  },
+  "confrontos": [
+    {
+      "id": "confronto-1",
+      "titulo": "O Torresmo venceu e eu nem sei explicar como, mas foi liderança",
+      "resumo": "Gente, deixa eu falar uma coisa. O Contagens Torresmo venceu por 122,78 a 102,88 e é a quarta vitória seguida dele. Quatro! Isso é o que eu chamo de sinergia corporativa. Chuba Hubbard fez 25,4 pontos, foi o funcionário do mês. Mas aí eu abro o banco e vejo Jordan Love com 27,3 pontos sentado lá, igual aquele estagiário que ninguém chama pra reunião e que no fim das contas é o único que sabe mexer no sistema. O Custelinha teve o Tetairoa McMillan fazendo 35,9 — maior pontuação individual da partida, o cara foi um foguete — e mesmo assim perdeu. Isso me lembra uma coisa que o Wayne Gretzky disse. Ou fui eu. Enfim: você perde 100% dos jogadores que deixa no banco. Saquon Barkley, 7,3, sentado. Rhamondre Stevenson, 15,7, sentado. 47,2 pontos de banco. É um downsizing que ninguém pediu.",
+      "momento_decisivo": "Quinshon Judkins zerando no Contagens Torresmo e o time ganhando mesmo assim. Isso é o que eu chamo de um líder que carrega a equipe. Mike Gesicki também zerou do outro lado e aí não carregou ninguém. Vai entender. Negócios.",
+      "vereditos": [
+        {
+          "manager": "Contagens Torresmo",
+          "texto": "Quatro vitórias seguidas e 8–7, você está voando, mas 70,3 pontos no banco é o tipo de coisa que o RH me obrigaria a comentar."
+        },
+        {
+          "manager": "Custelinha",
+          "texto": "Tetairoa McMillan fez 35,9 e você perdeu por 19,9 com Saquon Barkley de reserva. Isso não é azar, é um erro de gestão. E eu entendo de gestão, eu fiz um curso."
+        }
+      ]
+    },
+    {
+      "id": "confronto-2",
+      "titulo": "153,58! Isso é um número grande. Eu gosto de números grandes",
+      "resumo": "O Denver Bacons fez 153,58 pontos, a maior pontuação da rodada, e eu quero dizer uma coisa que vai parecer piada mas não é: ele pegou o Sean Tucker no free agent nesta mesma semana e o cara fez 21,3 pontos. Isso é contratação externa dando certo. É como quando eu contratei... bom, não importa. O Bisteca Lombos Patriots fez OITO movimentações. Oito! Trocou tight end, pegou de volta o tight end que tinha dispensado, dispensou Chris Godwin, pegou Jordan Mason, pegou Khalil Shakir. Isso não é um time, é uma reestruturação. E perdeu por 19,68. Jahmyr Gibbs fez 29,7 e Bucky Irving fez ZERO. Zero é um número muito triste. Sabe o que é mais triste? Patrick Mahomes com 6,46 no banco. Isso é quase um alívio, na verdade. Eu me emocionei um pouco escrevendo isso.",
+      "momento_decisivo": "Fernando Mendoza fazendo 28,96 no banco do Denver Bacons. Ele venceu com 75,86 pontos apodrecendo na reserva. Isso significa que o time reserva dele também venceria. Isso é profundidade de elenco, isso é o que eu tento explicar nas reuniões de segunda.",
+      "vereditos": [
+        {
+          "manager": "Denver Bacons",
+          "texto": "153,58 e três vitórias seguidas, você está em 8–7 e com cara de playoff. Mas 75,86 no banco quer dizer que você tem dois times e escalou o segundo melhor."
+        },
+        {
+          "manager": "Bisteca Lombos Patriots",
+          "texto": "Oito movimentações e três derrotas seguidas. Mexer no organograma não resolve quando o Bucky Irving zera, meu amigo."
+        }
+      ]
+    },
+    {
+      "id": "confronto-3",
+      "titulo": "O Baconators ganhou com metade do time dormindo e isso me assusta",
+      "resumo": "Ok. Ok. Eu preciso processar isso. O Baconators fez 145,44 pontos e venceu por 21,15. DJ Moore, 30,2 pontos, uma máquina, um ícone, um vendedor nato. Agora o banco: Myles Garrett 17, Marvin Harrison Jr. 15,4, Kyle Monangai 12,8. Total: 83,80 pontos sentados. Isso é mais que a pontuação de um time inteiro em dia ruim. É como ter o melhor vendedor do escritório e deixar ele no estoque contando clipes de papel. Do outro lado, o Green Ribs n' Roll teve Bo Nix com 23,04 e... é isso. Quarta derrota seguida, 4–11, último lugar. Eu quero fazer uma piada aqui mas sinceramente eu fiquei um pouco triste. Posso dar um abraço? Não presencialmente. Por escrito.",
+      "momento_decisivo": "Jaylen Warren com 4,6 pontos no Green Ribs n' Roll. Quando o seu running back titular faz o mesmo que o pior receptor do adversário, a planilha do trimestre não fecha. E eu sei o que é uma planilha que não fecha.",
+      "vereditos": [
+        {
+          "manager": "Baconators 🥓",
+          "texto": "Venceu com 83,80 no banco, que é um recorde de desperdício e, tecnicamente, de folga. Você é 7–8 e ainda tem chance, o que prova que a vida é injusta de um jeito bonito."
+        },
+        {
+          "manager": "Green Ribs n' Roll",
+          "texto": "Quatro derrotas seguidas, 4–11, lanterna. Bo Nix fez 23,04 sozinho e ninguém apareceu na reunião. Isso não é um time, é um home office coletivo."
+        }
+      ]
+    },
+    {
+      "id": "confronto-4",
+      "titulo": "Cinco pontos. CINCO. Isso é menos que o meu troco do almoço",
+      "resumo": "Bacon Smashers 134,04, Philadelphia Roast Pork 129,02. Margem de 5,02. Josh Allen fez 33,54 e salvou o dia como um verdadeiro líder — e eu sei reconhecer um líder quando vejo um, geralmente no espelho. Mas olha o banco do Bacon Smashers: Brock Purdy 23,58, Jordan Addison 22,8, total de 76,88 pontos de reserva. Ele venceu por 5 com setenta e seis no banco. Isso é sorte, não é estratégia, e eu digo isso com carinho e inveja. O Philadelphia Roast Pork teve Kenneth Walker III com 24,6, mas deixou Braelon Allen com 21,2 sentado. Vinte e um pontos. Perdeu por cinco. Eu não vou dizer nada. Eu já disse. Pronto, falei.",
+      "momento_decisivo": "Andrew Van Ginkel zerando no vencedor e o vencedor vencendo mesmo assim. Já Jeffery Simmons fez 2,4 no perdedor. A diferença entre zero e 2,4 é 2,4, e a diferença no placar foi 5,02. Eu fiz essa conta sozinho. Obrigado.",
+      "vereditos": [
+        {
+          "manager": "Bacon Smashers",
+          "texto": "Quebrou três derrotas seguidas com Josh Allen nas costas e 76,88 no banco. Vitória por 5,02 não se comemora, se agradece em silêncio."
+        },
+        {
+          "manager": "Philadelphia Roast Pork",
+          "texto": "Perdeu por 5,02 com Braelon Allen e os 21,2 dele no banco. Quarta derrota seguida, 5–10. Isso dói e eu sei que dói, porque eu também já perdi coisas importantes."
+        }
+      ]
+    },
+    {
+      "id": "confronto-5",
+      "titulo": "Green Baycon é o líder e o Toucinho apareceu só de corpo presente",
+      "resumo": "142,05 a 100,44. Quarenta e um pontos de diferença. Essa é a definição de uma reunião em que só um lado preparou slides. Bryce Young fez 30,5 pontos pelo Green Baycon, que agora é 10–5 e líder isolado, com quatro vitórias seguidas. E o engraçado é que o Micah Parsons dele ZEROU e nem fez falta. Quando você ganha de 41 com um titular zerado, você não está jogando fantasy, você está dando palestra. Agora o Toucinho. Caleb Williams fez 32,44, melhor pontuação individual do time, e o resto somou setenta e pouco. No banco: DeVonta Smith 21,2, Harold Fannin Jr. 18,9, Josh Jacobs 17,5. São 70,58 pontos de gente boa olhando o jogo pela janela. O Toucinho tem mais pontos feitos na temporada que qualquer time desta liga — 2036,37 — e fez a menor pontuação da semana. Isso é como ter o maior orçamento da filial e não conseguir comprar café.",
+      "momento_decisivo": "Spencer Shrader fazendo 2 pontos de kicker no Toucinho. Dois. Um kicker fazendo dois pontos é a coisa mais silenciosamente devastadora que eu vi hoje, e hoje eu já tinha visto o resto desta rodada.",
+      "vereditos": [
+        {
+          "manager": "Green Baycon",
+          "texto": "Líder em 10–5, quatro vitórias seguidas e venceu com Micah Parsons zerado. Só não comemore demais: você fez 142 contra um time que basicamente não escalou ninguém."
+        },
+        {
+          "manager": "Toucinho 🐗",
+          "texto": "Menor pontuação da rodada, 100,44, com 70,58 no banco e os melhores pontos feitos da liga. É um talento raro ser dono da melhor loja e esquecer de abrir."
+        }
+      ]
+    }
+  ],
+  "premios": [
+    {
+      "premio": "Cemitério de Craques",
+      "time": "Baconators 🥓",
+      "manager": "filipesaliba",
+      "detalhe": "Deixou 83,80 pontos apodrecendo no banco."
+    },
+    {
+      "premio": "O Choro é Livre",
+      "time": "Philadelphia Roast Pork",
+      "manager": "lucasrbtsantos",
+      "detalhe": "Perdeu por 5,02 para MarcioRezende. Ninguém merece."
+    },
+    {
+      "premio": "Vexame",
+      "time": "Toucinho 🐗",
+      "manager": "L-Emerick",
+      "detalhe": "Levou 142,05 a 100,44 de QueijoMinas. Placar de amistoso contra escolinha."
+    },
+    {
+      "premio": "Várzea",
+      "time": "Toucinho 🐗",
+      "manager": "L-Emerick",
+      "detalhe": "Menor pontuação da rodada: 100,44. Estava jogando?"
+    },
+    {
+      "premio": "Bola Cheia",
+      "time": "Denver Bacons",
+      "manager": "JrArnaldo13",
+      "detalhe": "Maior pontuação da rodada: 153,58. O único prêmio bom daqui."
+    }
+  ]
+}
