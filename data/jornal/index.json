@@ -1,6 +1,14 @@
 [
   {
     "temporada": 2026,
+    "semana": 16,
+    "arquivo": "2026-rodada-16.json",
+    "manchete": "Toucinho vence por 1,37 com 78,5 no banco: sorte não se explica",
+    "comentarista": "Seu Barriga",
+    "rotulo": "Rodada 16"
+  },
+  {
+    "temporada": 2026,
     "semana": 15,
     "arquivo": "2026-rodada-15.json",
     "manchete": "Toucinho senta 70 no banco e vira churrasco do Green Baycon",
