@@ -1,62 +1,45 @@
 {
   "temporada": 2026,
-  "semana": 16,
-  "gerado_em": "2026-12-24T13:09:27.192Z",
-  "manchete": "Semana 16: a rodada em que o choro vira planilha",
-  "coluna": "Pois é, chegamos na semana 16 e o boteco tá cheio de gente fazendo conta de cabeça pra ver se ainda dá. Green Baycon lidera com 10–5 e quatro vitórias seguidas, e mesmo assim tem gente aqui jurando que foi sorte de calendário — é a mesma gente que leva Terry McLaurin no IR dentro do roster só pra não admitir que errou o draft. Toucinho 🐗 tem 2036.37 pontos feitos, o maior ataque da liga, e ainda assim é 9–6, o que no meu dicionário se chama talento desperdiçado por teimosia de escalação. Contagens Torresmo vem de VVVV e é só o sexto colocado, provando que nessa liga acordar tarde é tradição.\n\nNa outra ponta do balcão, Philadelphia Roast Pork (5–10, quatro derrotas seguidas) e Green Ribs n' Roll (4–11, quatro derrotas seguidas) se encontram num jogo que a liga inteira vai fingir que não existe. É o clássico do desespero: Green Ribs n' Roll tem Lamar Jackson no IR e ainda abre o app toda terça esperando um milagre, enquanto Philadelphia Roast Pork tem Drake Maye como Out e Drake Maye como plano A, B e C. Um dos dois vai vencer, e vai comemorar como se tivesse ganhado o título. Deixa, eles merecem.\n\nNo meio da tabela, Custelinha (8–7, vindo de DVDD) recebe Bisteca Lombos Patriots (9–6, três derrotas seguidas), num duelo entre dois times cujos boletins médicos parecem lista de chamada de enfermaria — Bisteca tem oito nomes ali, incluindo Bucky Irving como Doubtful e A.J. Brown no IR, e ainda vai entrar achando que dá pra confiar no banco. Baconators 🥓 e Bacon Smashers fecham a noite com um 7–8 contra 7–8 que decide quem continua sonhando; o retrospecto é 2 × 0 pros Baconators, mas retrospecto não joga, assim como seu kicker favorito.",
+  "semana": 17,
+  "gerado_em": "2026-12-31T13:08:41.227Z",
+  "manchete": "Semana 17: Green Baycon e Toucinho brigam pelo topo e ninguém quer tropeçar",
+  "coluna": "Chegou a semana 17 e o Seu Pururuca já encheu o copo, porque essa é a hora em que a liga costuma fazer besteira grande. Green Baycon lidera com 10–6 e 2134.41 pontos feitos — quatro pontinhos de vantagem no PF pra cima do Toucinho 🐗, que também está 10–6 com 2132.57. Isso mesmo: a liderança dessa liga está decidida por menos ponto do que um kicker chutando contra o vento. Bisteca Lombos Patriots também tem 10–6 e está em terceiro, o que prova que ninguém aqui ganhou nada ainda, só sobreviveu.\n\nNo jogo-1, Denver Bacons chega com quatro vitórias seguidas e cara de quem descobriu o waiver tarde demais, mas descobriu. Do outro lado, Toucinho 🐗 tem o boletim médico mais bagunçado da rodada: Emanuel Wilson, Ollie Gordon II, DeVonta Smith e Zach Charbonnet todos como Questionable. Quatro dúvidas, quatro oportunidades de o Toucinho fazer a escolha errada na sexta de manhã. Denver, por sua vez, perdeu Tyler Shough, De'Zhaun Stribling e Davante Adams pro IR, e ainda tem Jacob Rodriguez como Questionable — ou seja, é time quebrado contra time indeciso, e o Pururuca adora esse tipo de espetáculo.\n\nNo jogo-2, Contagens Torresmo (8–8, 1985.38 PF) recebe o líder Green Baycon e vem de uma derrota depois de três vitórias — a famosa recaída. Tem Stefon Diggs e Maxx Crosby como Questionable, e o Green Baycon tem Terry McLaurin e Alec Pierce no IR e Drake London como Questionable, ou seja, líder correndo com o receiving corps remendado. E lá no fundo do poço, Green Ribs n' Roll com 4–12 e quatro derrotas seguidas, enquanto Custelinha conseguiu a proeza de cair três seguidas vindo de vitória. Teimosia custa caro, senhores — e nessa liga ela é parcelada sem juros.\n\nÚltimo recado do porco velho: a escalação trava quando o jogo começa. Depois que a bola rola, não adianta chorar no grupo nem xingar o Pururuca. Arrume o time ANTES.",
   "palpites": [
     {
-      "confronto": "Contagens Torresmo × Toucinho 🐗",
+      "confronto": "Denver Bacons × Toucinho 🐗",
       "favorito": "Toucinho 🐗",
-      "porque": "2036.37 pontos feitos é argumento melhor do que uma sequência de quatro vitórias em cima de quem tá no fundo."
+      "porque": "Quatro Questionable assustam, mas 2132.57 pontos feitos assustam mais — e o Toucinho já venceu esse confronto antes."
     },
     {
-      "confronto": "Denver Bacons × Green Baycon",
+      "confronto": "Contagens Torresmo × Green Baycon",
       "favorito": "Green Baycon",
-      "porque": "Líder com 10–5 e VVVV contra um time que tem o próprio QB listado como Out — vai ser rápido."
-    },
-    {
-      "confronto": "Custelinha × Bisteca Lombos Patriots",
-      "favorito": "Custelinha",
-      "porque": "Bisteca vem de três derrotas e com meia escalação no boletim; até o Custelinha DVDD aproveita isso."
-    },
-    {
-      "confronto": "Green Ribs n' Roll × Philadelphia Roast Pork",
-      "favorito": "Philadelphia Roast Pork",
-      "porque": "Tem 32 pontos feitos a mais na temporada, que nesse duelo de 4–11 contra 5–10 já é vantagem de elite."
-    },
-    {
-      "confronto": "Baconators 🥓 × Bacon Smashers",
-      "favorito": "Baconators 🥓",
-      "porque": "Já ganharam as duas anteriores e o Smashers tem o pior ataque da liga com 1792.62."
+      "porque": "Mesmo com o setor de recebedores em obras, o líder da liga só precisa aparecer pra ganhar do Torresmo de novo."
     }
   ],
   "boletim": [
     {
-      "time": "Contagens Torresmo",
+      "time": "Denver Bacons",
       "jogadores": [
-        "Quinshon Judkins (RB) — Questionable",
-        "Jeremiyah Love (RB) — IR",
-        "KC Concepcion Jr. (WR) — Questionable",
-        "Stefon Diggs (WR) — Questionable",
-        "Maxx Crosby (DE) — Questionable",
-        "Joe Burrow (QB) — Questionable"
+        "Tyler Shough (QB) — IR",
+        "De'Zhaun Stribling (WR) — IR",
+        "Jacob Rodriguez (LB) — Questionable",
+        "Davante Adams (WR) — IR"
       ]
     },
     {
       "time": "Toucinho 🐗",
       "jogadores": [
-        "Josh Jacobs (RB) — Questionable",
-        "Amon-Ra St. Brown (WR) — Questionable",
+        "Emanuel Wilson (RB) — Questionable",
+        "Ollie Gordon II (RB) — Questionable",
+        "DeVonta Smith (WR) — Questionable",
         "Zach Charbonnet (RB) — Questionable"
       ]
     },
     {
-      "time": "Denver Bacons",
+      "time": "Contagens Torresmo",
       "jogadores": [
-        "Tyler Shough (QB) — Out",
-        "De'Zhaun Stribling (WR) — IR",
-        "Davante Adams (WR) — IR"
+        "Stefon Diggs (WR) — Questionable",
+        "Maxx Crosby (DE) — Questionable"
       ]
     },
     {
@@ -64,71 +47,7 @@
       "jogadores": [
         "Terry McLaurin (WR) — IR",
         "Drake London (WR) — Questionable",
-        "Alec Pierce (WR) — IR",
-        "Christian Watson (WR) — Questionable",
-        "Chase Brown (RB) — Questionable"
-      ]
-    },
-    {
-      "time": "Custelinha",
-      "jogadores": [
-        "Edgerrin Cooper (LB) — IR",
-        "Aaron Jones Sr. (RB) — Questionable",
-        "Saquon Barkley (RB) — IR",
-        "Rhamondre Stevenson (RB) — Questionable"
-      ]
-    },
-    {
-      "time": "Bisteca Lombos Patriots",
-      "jogadores": [
-        "Bucky Irving (RB) — Doubtful",
-        "Brock Bowers (TE) — Questionable",
-        "TreVeyon Henderson (RB) — IR",
-        "Mike Evans (WR) — Questionable",
-        "A.J. Brown (WR) — IR",
-        "Deebo Samuel Sr. (WR) — Questionable",
-        "Trevor Lawrence (QB) — Questionable",
-        "Devin Lloyd (LB) — Doubtful"
-      ]
-    },
-    {
-      "time": "Green Ribs n' Roll",
-      "jogadores": [
-        "Jack Campbell (LB) — IR",
-        "Travis Hunter (DB) — Questionable",
-        "Darren Waller (TE) — Questionable",
-        "Lamar Jackson (QB) — IR",
-        "Kyle Hamilton (DB) — Questionable",
-        "Tank Dell (WR) — Questionable"
-      ]
-    },
-    {
-      "time": "Philadelphia Roast Pork",
-      "jogadores": [
-        "Chris Rodriguez Jr. (RB) — Questionable",
-        "Drake Maye (QB) — Out",
-        "Bhayshul Tuten (RB) — Questionable",
-        "David Montgomery (RB) — IR",
-        "Greg Rousseau (DE) — Questionable"
-      ]
-    },
-    {
-      "time": "Baconators 🥓",
-      "jogadores": [
-        "Malik Washington (WR) — IR",
-        "Carnell Tate (WR) — Questionable",
-        "Myles Garrett (DE) — Questionable",
-        "Bijan Robinson (RB) — Questionable"
-      ]
-    },
-    {
-      "time": "Bacon Smashers",
-      "jogadores": [
-        "Tremaine Edmunds (LB) — IR",
-        "Andrew Van Ginkel (LB) — IR",
-        "Kenny Gainwell (RB) — IR",
-        "Pat Freiermuth (TE) — Questionable",
-        "Tucker Kraft (TE) — IR"
+        "Alec Pierce (WR) — IR"
       ]
     }
   ]
